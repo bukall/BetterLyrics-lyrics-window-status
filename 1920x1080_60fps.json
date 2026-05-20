@@ -1,7 +1,7 @@
 {
   "Name": "\u5168\u5C4F\u6A21\u5F0F",
   "IsDefault": false,
-  "MonitorDeviceName": "\\\\.\\DISPLAY13",
+  "MonitorDeviceName": "\\\\.\\DISPLAY2",
   "IsWorkArea": false,
   "IsAlwaysOnTop": true,
   "IsAlwaysOnTopPolling": false,
@@ -19,14 +19,14 @@
   "IsFullscreen": false,
   "LayoutProfileId": "f527b6e1-c876-42fc-aa2a-6a7ec4b5e18c",
   "WindowBounds": {
-    "X": 285,
-    "Y": -653,
+    "X": 88,
+    "Y": -1110,
     "Width": 1920,
     "Height": 1080,
-    "Left": 285,
-    "Top": -653,
-    "Right": 2205,
-    "Bottom": 427,
+    "Left": 88,
+    "Top": -1110,
+    "Right": 2008,
+    "Bottom": -30,
     "IsEmpty": false
   },
   "DockHeight": 64,
@@ -193,6 +193,11 @@
   "AlbumArtAreaEffectSettings": {
     "SongInfoAutoScroll": true,
     "ImageSwitchType": 1,
+    "FadeOut": false,
+    "FadeOutStartPointX": 0,
+    "FadeOutStartPointY": 0,
+    "FadeOutEndPointX": 1,
+    "FadeOutEndPointY": 0,
     "IsActive": false
   },
   "IsAdaptToEnvironment": false,
